@@ -1,7 +1,7 @@
 <div align="center">
 <img width="300" height="188" alt="image" src="https://github.com/user-attachments/assets/e07e52db-3fb7-46cd-a918-b9f4313389ed" />
 
-*les!* ✨ he/she 🌈" 21 y.o *schizo girlboy* thing
+*zappa or les!* ✨ he/she 🌈" 21 y.o *schizo girlboy* thing
 
 <img src="https://github.com/user-attachments/assets/2fe9bdbe-4dbc-4990-9d44-dc96b8a0ee22" width=50% height=50%>
  
