@@ -1,5 +1,5 @@
 <div align="center">
-<img width="300" height="188" alt="image" src="https://github.com/user-attachments/assets/e07e52db-3fb7-46cd-a918-b9f4313389ed" />
+<img width="300" height="188" alt="image" src="https://file.garden/ai-EcCV9Jgejpt-4/IMG_4430.jpeg" />
 
 *momo* 💕 she/it 🌈" 20+ y.o *genderfluid* 
 
