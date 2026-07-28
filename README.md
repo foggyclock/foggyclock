@@ -10,7 +10,9 @@
 
 obsessed with the gross and unconventional. i have loved everything that has existed! top contender for worlds worst taste in men
 
-i am mentally disabled
+mentally ill/disabled + socially stunted so i may come off as odd. i love making new friends though!! talk to me about my hyperfixations/special interests/yumes
+
+current infatuation is animal hospital. i 
 
 <img src="https://github.com/user-attachments/assets/2fe9bdbe-4dbc-4990-9d44-dc96b8a0ee22" width=50% height=50%>
  
