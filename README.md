@@ -1,7 +1,7 @@
 <div align="center">
 <img width="300" height="188" alt="image" src="https://github.com/user-attachments/assets/e07e52db-3fb7-46cd-a918-b9f4313389ed" />
 
-*momo* 💕 she/her 🌈" 20+ y.o *genderfluid* 
+*momo* 💕 she/it 🌈" 20+ y.o *genderfluid* 
 
 
  
