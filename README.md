@@ -14,5 +14,5 @@ mentally ill/disabled + socially stunted so i may come off as odd. i love making
 
 current infatuation is animal hospital
 
-<img src="https://github.com/user-attachments/assets/2fe9bdbe-4dbc-4990-9d44-dc96b8a0ee22" width=50% height=50%>
+<img src="https://file.garden/ai-EcCV9Jgejpt-4/IMG_4428.gif" width=100% height=50%>
  
